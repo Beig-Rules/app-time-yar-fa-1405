@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تایم‌یار | مدیریت زمان هوشمند</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#aaa;--accent:#fff;--border:#2a2a2a;--card:#111}
+body.light{--bg:#fafafa;--fg:#111;--muted:#555;--accent:#000;--border:#e5e5e5;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Tahoma,"Vazirmatn",sans-serif;background:var(--bg);color:var(--fg);line-height:1.75}
+.container{max-width:1100px;margin:auto;padding:1.5rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--border)}
+nav a{color:var(--fg);text-decoration:none;margin-right:1.5rem}
+.hero{padding:6rem 0 4rem;text-align:center}
+.hero h1{font-size:3.2rem;font-weight:700;margin-bottom:1rem}
+.hero p{font-size:1.25rem;color:var(--muted);max-width:600px;margin:0 auto 2rem}
+.btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn{background:var(--accent);color:var(--bg);padding:1rem 2rem;text-decoration:none;border-radius:8px;font-weight:600;display:inline-flex;align-items:center;gap:0.5rem}
+.btn.outline{background:transparent;color:var(--fg);border:1px solid var(--border)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;margin:4rem 0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.8rem;text-align:center}
+.section{margin:4rem 0}
+.section h2{font-size:2rem;text-align:center;margin-bottom:2rem}
+.toggle{background:none;border:1px solid var(--border);color:inherit;padding:0.5rem 1rem;border-radius:6px;cursor:pointer}
+footer{text-align:center;padding:2rem 0;color:var(--muted);border-top:1px solid var(--border);margin-top:3rem}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<strong>تایم‌یار</strong>
+<nav>
+<a href="#features">ویژگی‌ها</a>
+<a href="#download">دانلود</a>
+</nav>
+<button class="toggle" id="theme">تم روشن</button>
+</header>
+<section class="hero">
+<h1>زمان خود را در دست بگیر</h1>
+<p>اپ تایم‌یار با هوش مصنوعی، بهترین ابزار مدیریت زمان و عادت‌سازی برای فارسی‌زبانان</p>
+<div class="btns">
+<a href="#download" class="btn">دانلود اندروید</a>
+<a href="#download" class="btn outline">دانلود iOS</a>
+</div>
+</section>
+<section id="features" class="section">
+<h2>ویژگی‌های کلیدی</h2>
+<div class="features">
+<div class="card"><h3>ترکینگ هوشمند</h3><p>تحلیل الگوی زمان و پیشنهاد بهبود</p></div>
+<div class="card"><h3>عادت‌سازی</h3><p>سیستم ساده برای ساخت عادت‌های جدید</p></div>
+<div class="card"><h3>گزارش فارسی</h3><p>داشبورد کامل به زبان فارسی و RTL</p></div>
+<div class="card"><h3>همگام‌سازی</h3><p>همگام با تقویم شمسی و ابزارهای ایرانی</p></div>
+</div>
+</section>
+<section id="download" class="section" style="text-align:center">
+<h2>دانلود رایگان</h2>
+<p style="margin-bottom:2rem;color:var(--muted)">نسخه ۱.۲ منتشر شده — بدون نیاز به ثبت‌نام</p>
+<div class="btns">
+<a href="#" class="btn">گوگل پلی</a>
+<a href="#" class="btn">اپ استور</a>
+</div>
+</section>
+<footer>&copy; ۱۴۰۵ تایم‌یار — ساخته شده در ایران</footer>
+</div>
+<script>
+document.getElementById('theme').onclick=function(){document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'تم تیره':'تم روشن'};
+</script>
+</body>
+</html>
